@@ -1,0 +1,36 @@
+# Datos crudos descargados (ya están públicos en OpenNeuro, no hace falta duplicarlos)
+2
+
+
+data/
+3
+on005420/
+4
+*.edf
+5
+
+6
+# Archivos temporales de Jupyter/Colab
+7
+.ipynb_checkpoints/
+8
+__pycache__/
+9
+*.pyc
+10
+
+11
+# Entornos virtuales
+12
+.venv/
+13
+env/
+14
+
+15
+# Sistema
+16
+.DS_Store
+17
+Thumbs.db
+18
