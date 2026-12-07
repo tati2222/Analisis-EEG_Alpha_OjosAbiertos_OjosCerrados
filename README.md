@@ -30,11 +30,11 @@ Estimación de la densidad espectral de potencia (método de Welch, ventanas de 
 Cálculo de potencia alfa (8–13 Hz) en canales occipitales (O1, O2) y Pz.
 Comparación intraindividual OA vs. OC (test de Wilcoxon pareado + corrección por FDR), sobre los participantes con ambas condiciones válidas.
 Visualización de resultados.
-Resultados
+#Resultados
 
 Pendiente — se agregan en results/ una vez corrido el pipeline completo.
 
-Alcances y limitaciones
+#Alcances y limitaciones
 
 Los resultados describen esta muestra específica (mujeres de 60 a 80 años) y no deben generalizarse automáticamente a otras edades, sexos o poblaciones. La comparación principal es intraindividual, sobre los participantes con ambas condiciones y registros que superan el control de calidad.
 
@@ -42,18 +42,18 @@ Los resultados describen esta muestra específica (mujeres de 60 a 80 años) y n
 
 Python, Google Colab, MNE-Python, NumPy, Pandas, SciPy, Matplotlib, Seaborn, statsmodels. Ver requirements.txt para versiones exactas.
 
-Datos y ética
+#Datos y ética
 
 El dataset es público, fue compartido de forma anonimizada por sus autores originales a través de OpenNeuro, y su uso secundario con fines de análisis no requiere aprobación ética adicional. Se cita la fuente original en la sección de referencias.
 
-Licencia
+#Licencia
 
-El código de este repositorio se distribuye bajo licencia MIT (ver LICENSE). El dataset tiene su propia licencia, definida por OpenNeuro/sus autores — consultar la página del dataset antes de redistribuirlo.
+Todos los derechos reservados (ver LICENSE). Este repositorio se comparte con fines de evaluación académica y portafolio; no se autoriza su reutilización, modificación o redistribución sin permiso previo del autor. El dataset tiene su propia licencia, definida por OpenNeuro/sus autores.
 
-Cómo citar
+#Cómo citar
 
 Ver CITATION.cff.
 
-Referencias
+#Referencias
 OpenNeuro dataset ds005420: https://openneuro.org/datasets/ds005420
 Gramfort, A. et al. (2013). MEG and EEG data analysis with MNE-Python. Frontiers in Neuroscience, 7, 267.
