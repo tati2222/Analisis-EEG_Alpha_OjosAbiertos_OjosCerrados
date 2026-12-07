@@ -1,8 +1,8 @@
-##Análisis de actividad alfa en EEG durante ojos abiertos y ojos cerrados
+# Análisis de actividad alfa en EEG durante ojos abiertos y ojos cerrados
 
 Proyecto de neurociencia computacional: se analiza y compara la potencia espectral de la banda alfa (8–13 Hz) del EEG en reposo, durante ojos abiertos (OA) y ojos cerrados (OC), en una muestra de 37 mujeres de 60 a 80 años.
 
-# Pregunta de investigación
+ Pregunta de investigación
 
 ¿Cómo varía la potencia de la actividad alfa (8–13 Hz) entre las condiciones de ojos abiertos y ojos cerrados en mujeres de entre 60 y 80 años?
 
@@ -16,11 +16,11 @@ Frecuencia de muestreo: 500 Hz. Canales: 20 (19 EEG según el sistema 10-20 + 1 
 Los datos no están incluidos en este repositorio (son ~0.4 GB y ya están alojados públicamente en OpenNeuro). Se descargan automáticamente al correr la primera celda del notebook.
 
 
-# #Cómo correrlo
+# Cómo correrlo
 
 El notebook está pensado para Google Colab (necesita acceso a internet para descargar el dataset desde OpenNeuro).
 
-# # Metodología 
+# Metodología 
 Inventario de participantes y condiciones (OA/OC).
 Auditoría de calidad: duración, frecuencia de muestreo, canales, amplitudes, filtros declarados en los metadatos BIDS.
 Hallazgo documentado (QC-001): 4 registros (sub-40/OA, sub-45/OA, sub-49/OC, sub-9/OA) declaran un filtro pasa-bajos distinto (30 Hz en vez de 60 Hz) — no afecta la banda alfa de interés.
@@ -38,7 +38,7 @@ Alcances y limitaciones
 
 Los resultados describen esta muestra específica (mujeres de 60 a 80 años) y no deben generalizarse automáticamente a otras edades, sexos o poblaciones. La comparación principal es intraindividual, sobre los participantes con ambas condiciones y registros que superan el control de calidad.
 
-Herramientas
+#Herramientas
 
 Python, Google Colab, MNE-Python, NumPy, Pandas, SciPy, Matplotlib, Seaborn, statsmodels. Ver requirements.txt para versiones exactas.
 
